@@ -6,7 +6,7 @@
 
 * **Body Params:**
 
-```json
+```javascript
 {
 	"phone_number": "5561991497085",
 	"password": "password",
@@ -16,7 +16,7 @@
 
 * **Success Response:**
 
-```json
+```javascript
 {
 	"id": "cf3c0d6b-ac3c-493c-9aad-281363885ac6",
 	"time_to_cancel": 0,
