@@ -6,7 +6,7 @@
 
 * **Body Params:**
 
-```javascript
+```json
 {
 	"phone_number": "5561991497085",
 	"password": "password",
