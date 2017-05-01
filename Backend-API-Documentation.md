@@ -1,3 +1,5 @@
 Coach endpoints
+
 Student enpoints
-Notification enpoints
+
+General enpoints
