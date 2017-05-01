@@ -1,4 +1,4 @@
-Register
+[Register](https://github.com/dccruzt/yo_coach_server_api/wiki/Register)
 
 Register Student
 
