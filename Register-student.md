@@ -31,3 +31,16 @@
 	"remove_at": null
 }
 ```
+
+* **Error Response:**
+```json
+{
+	"code": "EXISTING_USER",
+	"message": "The user can not be added because already was registred by the same coach."
+}
+
+{
+	"code": "INVALID_ROL",
+	"message": "The user can not be added because has a profile with no permissions."
+}
+```
