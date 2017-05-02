@@ -10,4 +10,4 @@
 
 Save gym
 
-List gyms
+[List gyms](https://github.com/dccruzt/yo_coach_server_api/wiki/List-gyms)
