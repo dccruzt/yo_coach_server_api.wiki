@@ -8,6 +8,6 @@
 
 [List schedules](https://github.com/dccruzt/yo_coach_server_api/wiki/List-schedules)
 
-Save gym
+[Save gym](https://github.com/dccruzt/yo_coach_server_api/wiki/Save-gym)
 
 [List gyms](https://github.com/dccruzt/yo_coach_server_api/wiki/List-gyms)
