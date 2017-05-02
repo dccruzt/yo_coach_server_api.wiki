@@ -2,4 +2,4 @@
 
 Student enpoints
 
-General enpoints
+[Schedule endpoints](https://github.com/dccruzt/yo_coach_server_api/wiki/Schedule-endpoints)
