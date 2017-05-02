@@ -54,8 +54,3 @@
 	"remove_at": null
 }
 ```
-
-* **Error Response:**
-```json
-
-```
