@@ -1,13 +1,13 @@
 [Register](https://github.com/dccruzt/yo_coach_server_api/wiki/Register)
 
-Register Student
+[Register student](https://github.com/dccruzt/yo_coach_server_api/wiki/Register-student)
 
-Save Schedule
+Save schedule
 
-Save Gym
+Save gym
 
-List Students
+List students
 
-List Schedules
+List schedules
 
-List Gyms
+List gyms
