@@ -2,7 +2,7 @@
 
 [Register student](https://github.com/dccruzt/yo_coach_server_api/wiki/Register-student)
 
-List students
+[List students](https://github.com/dccruzt/yo_coach_server_api/wiki/List-students)
 
 [Save schedule](https://github.com/dccruzt/yo_coach_server_api/wiki/Save-schedule)
 
