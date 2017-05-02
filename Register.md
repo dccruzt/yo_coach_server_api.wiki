@@ -38,3 +38,11 @@
 	"remove_at": null
 }
 ```
+
+* **Error Response:**
+```json
+{
+	"code": "INVALID_ACCOUNT",
+	"message": "Name 5561991497085 is already taken., "
+}
+```
