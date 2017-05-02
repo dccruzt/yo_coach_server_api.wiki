@@ -16,7 +16,7 @@
 
 * **Success Response:**
 
-```javascript
+```json
 {
 	"id": "cf3c0d6b-ac3c-493c-9aad-281363885ac6",
 	"time_to_cancel": 0,
