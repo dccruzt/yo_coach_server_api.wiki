@@ -1,13 +1,13 @@
-[Register](https://github.com/dccruzt/yo_coach_server_api/wiki/Register)
+[Register](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-Register)
 
-[Register student](https://github.com/dccruzt/yo_coach_server_api/wiki/Register-student)
+[Register student](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-Register-student)
 
-[List students](https://github.com/dccruzt/yo_coach_server_api/wiki/List-students)
+[List students](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-List-students)
 
-[Save schedule](https://github.com/dccruzt/yo_coach_server_api/wiki/Save-schedule)
+[Save schedule](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-Save-schedule)
 
-[List schedules](https://github.com/dccruzt/yo_coach_server_api/wiki/List-schedules)
+[List schedules](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-List-schedules)
 
-[Save gym](https://github.com/dccruzt/yo_coach_server_api/wiki/Save-gym)
+[Save gym](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-Save-gym)
 
-[List gyms](https://github.com/dccruzt/yo_coach_server_api/wiki/List-gyms)
+[List gyms](https://github.com/dccruzt/yo_coach_server_api/wiki/(Coach)-List-gyms)
