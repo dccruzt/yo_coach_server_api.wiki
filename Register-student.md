@@ -35,7 +35,7 @@
 * **Error Response:**
 ```json
 {
-	"code": "EXISTING_USER",
+	"code": "INVALID_USER",
 	"message": "The user can not be added because already was registred by the same coach."
 }
 
