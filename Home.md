@@ -1,1 +1,1 @@
-Welcome to the yo_coach_server_api wiki!
+[Backend API Documentation](https://github.com/dccruzt/yo_coach_server_api/wiki/Backend-API-Documentation)
